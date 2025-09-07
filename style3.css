@@ -1,0 +1,59 @@
+/* Style général du site */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 1.8em;
+  color: #007BFF;
+}
+
+.content {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.shiny-app {
+  width: 100%;
+  height: 800px;
+  border: none;
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+  margin: 20px 0;
+
+  
+}

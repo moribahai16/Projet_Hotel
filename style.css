@@ -1,0 +1,22 @@
+img{
+    border-radius: 35px;
+    width: 100 % ;
+    margin-left: 20px;
+}
+label{
+    background-image: url(fond_page.jpg);
+    background-repeat: no-repeat;
+    background-size: 90% 200%;   
+    background-position: center center;
+    }
+ footer{
+     top: 0px;
+     height: 110px;
+ }
+ table{
+     border: solid 1px;
+     border-radius: 20px;
+ }
+ .cellule1{
+     margin-left: 40px;
+ }
